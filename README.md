@@ -127,17 +127,6 @@ Optional docs locally:
 uv run dbt docs generate
 uv run dbt docs serve
 ```
-
----
-
-## 🗺️ Next steps
-
-- v2 on Databricks (in development)
-- Dimensional model (facts and dimensions) including job skills
-- Incremental model for the postings fact table
-- Window functions for month-over-month change
-- Generate dbt docs inside the CI workflow
-
 ---
 
 ## 📁 Project layout
