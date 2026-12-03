@@ -10,7 +10,7 @@ A public dbt + DuckDB pipeline over ~692k real job postings, rebuilt and republi
 - Publishes the finished warehouse from CI, plus a hosted docs site — open to anyone, no credentials
 - Runs itself on GitHub Actions: every push and every Monday
 
-> **v1 of this pipeline** — everything free and local-friendly: DuckDB as the warehouse, GitHub Actions as the scheduler. v2, a production-grade rebuild on Databricks, is in development.
+> **v1 of this pipeline** — everything free and local-friendly: DuckDB as the warehouse, GitHub Actions as the scheduler. **[v2 on Databricks is available](https://github.com/Jones51/dbt-databricks-pipeline)**, with a star schema, SCD2 snapshots, incremental loads and a scheduled job.
 >
 > **Credits:** built following Luke Barousse's course [dbt for Data Analytics & Engineering - Full Course with 2 Projects](https://www.youtube.com/watch?v=1Bf049kXV2g). The dataset comes from the [course repository](https://github.com/lukebarousse/dbt_Analytics_Engineering_Course).
 
